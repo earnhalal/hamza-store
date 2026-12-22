@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://earnhalal.github.io/hamza-store/glownest-daily/sitemap.xml
